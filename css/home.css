@@ -87,9 +87,7 @@ button {
 	position: sticky;
 	top: 0;
 	z-index: 200;
-	background: rgba(255, 255, 255, 0.94);
-	backdrop-filter: blur(8px);
-	-webkit-backdrop-filter: blur(8px);
+	background: #ffffff;
 	border-bottom: 1px solid var(--border);
 }
 
@@ -651,10 +649,13 @@ body.js-motion .reveal.is-in {
 		left: 0;
 		right: 0;
 		bottom: 0;
+		height: calc(100vh - 68px);
+		height: calc(100dvh - 68px);
 		background: var(--bg);
-		padding: 16px 24px 32px;
+		padding: 16px 24px calc(48px + env(safe-area-inset-bottom));
 		overflow-y: auto;
-		z-index: 199;
+		-webkit-overflow-scrolling: touch;
+		z-index: 250;
 		border-top: 1px solid var(--border);
 	}
 	.site-nav.is-open {
