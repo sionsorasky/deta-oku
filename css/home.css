@@ -1028,3 +1028,24 @@ body.js-motion .reveal.is-in {
 		padding: 22px 20px;
 	}
 }
+
+/* Overview Video (index.html) */
+.video-frame {
+	position: relative;
+	width: 100%;
+	max-width: 840px;
+	margin: 0 auto;
+	aspect-ratio: 16 / 9;
+	border-radius: 16px;
+	overflow: hidden;
+	border: 1px solid var(--border);
+	background: #000;
+}
+
+.video-frame iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: none;
+}
