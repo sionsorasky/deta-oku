@@ -6,144 +6,194 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="roblox鉄道を作りたいけどモデリング力がない？このサーバーを訪れてみてください！">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vegas/2.5.4/vegas.min.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
 
 <body class="home">
 
-<div id="container">
+<header class="site-header">
+	<div class="header-inner">
+		<h1 id="logo">
+			<a href="index.html">
+				<img src="images/logo.png" alt="デタオク">
+				<span class="logo-text">デタオク</span>
+			</a>
+		</h1>
 
-<header>
-<h1 id="logo"><a href="index.html"><img src="images/logo.png" alt="デタオク"></a></h1>
-	<!--開閉ブロック-->
-	<div id="menubar">
-	<nav>
-	<ul>
-	<li class="current"><a href="index.html">ホーム</a></li>
-	<li><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
-	<li><a href="">チャンネル紹介</a>
-		<ul>
-			<li><a href="channel.html#buy">販売</a></li>
-			<li><a href="channel.html#please">制作依頼</a></li>
-			<li><a href="channel.html#lookme">制作品チャット</a></li>
-			<li><a href="channel.html#ads">宣伝</a></li>
-		</ul>
-	</li>
-	<li><a href="contact.html">お問い合わせ/BAN解除申請</a></li>
-	<li><a href="robux/index.html">robux計算機</a></li>
-	</ul>
-	</nav>
+		<button type="button" id="nav-toggle" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+			<span></span>
+			<span></span>
+		</button>
+
+		<nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+			<ul>
+				<li class="current"><a href="index.html">ホーム</a></li>
+				<li class="has-sub">
+					<a href="channel.html">チャンネル紹介</a>
+					<ul class="sub-menu">
+						<li><a href="channel.html#buy">販売</a></li>
+						<li><a href="channel.html#please">制作依頼</a></li>
+						<li><a href="channel.html#lookme">制作品チャット</a></li>
+						<li><a href="channel.html#ads">宣伝</a></li>
+						<li><a href="channel.html#vc">VC＆聞き専</a></li>
+					</ul>
+				</li>
+				<li><a href="robux/index.html">robux計算機</a></li>
+				<li><a href="contact.html">お問い合わせ/BAN解除申請</a></li>
+				<li class="nav-cta"><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
+			</ul>
+		</nav>
 	</div>
-	<!--/#menubar-->
 </header>
 
-<!--スライドショー-->
-<div id="mainimg-box">
-<div id="mainimg"></div>
-</div>
+<main>
 
-<div id="contents">
+	<!-- Hero -->
+	<section class="hero">
+		<div class="container">
+			<div class="hero-header reveal">
+				<p class="hero-eyebrow">Roblox交通関連データ販売サーバー</p>
+				<h2 class="hero-title">ようこそ、デタオク❗️公式サイトへ</h2>
+				<p class="hero-lead">
+					デタオク❗️は、roblox交通のデータを中心としたゲーム開発で使えるデータを購入・販売できるdiscordサーバーです。1日平均6品が出品されます！
+				</p>
+				<div class="hero-actions">
+					<a class="btn btn-primary" href="https://discord.gg/NwaPqJsG4k">いますぐ参加する</a>
+					<a class="btn btn-secondary" href="channel.html">チャンネル紹介を見る</a>
+				</div>
+			</div>
 
-<main class="column">
+			<div class="hero-media reveal">
+				<div class="slideshow-frame">
+					<div id="mainimg"></div>
+				</div>
+				<div class="slideshow-controls">
+					<div class="slide-dots" role="tablist" aria-label="スライド切り替え">
+						<button type="button" class="dot is-active" data-slide="0" aria-label="1枚目の画像"></button>
+						<button type="button" class="dot" data-slide="1" aria-label="2枚目の画像"></button>
+						<button type="button" class="dot" data-slide="2" aria-label="3枚目の画像"></button>
+					</div>
+					<div class="slide-arrows">
+						<button type="button" id="slide-prev" class="arrow-btn" aria-label="前の画像">&#8592;</button>
+						<button type="button" id="slide-next" class="arrow-btn" aria-label="次の画像">&#8594;</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
 
-<div class="main">
+	<!-- Channels -->
+	<section class="section section-tinted">
+		<div class="container reveal">
+			<div class="section-head">
+				<h3>チャンネル集</h3>
+				<a class="text-link" href="channel.html">詳しく見る →</a>
+			</div>
 
-<section>
+			<nav aria-label="チャンネル一覧">
+				<ul class="channel-grid">
+					<li>
+						<a href="channel.html#buy" class="channel-card">
+							<span class="card-num">01</span>
+							<span class="card-title">販売</span>
+							<span class="card-desc">1日平均6品出品。無料から高価なものまで様々な商品を取り揃えています。</span>
+						</a>
+					</li>
+					<li>
+						<a href="channel.html#please" class="channel-card">
+							<span class="card-num">02</span>
+							<span class="card-title">制作依頼</span>
+							<span class="card-desc">モデル制作が上手くなくても、得意な人が制作代行してくれます。</span>
+						</a>
+					</li>
+					<li>
+						<a href="channel.html#lookme" class="channel-card">
+							<span class="card-num">03</span>
+							<span class="card-title">制作品チャット</span>
+							<span class="card-desc">自分の制作物の写真を公開し、アドバイスをもらうこともできます。</span>
+						</a>
+					</li>
+					<li>
+						<a href="channel.html#ads" class="channel-card">
+							<span class="card-num">04</span>
+							<span class="card-title">宣伝</span>
+							<span class="card-desc">あなたの会社を100人超えの当サーバーで宣伝できます。</span>
+						</a>
+					</li>
+					<li>
+						<a href="channel.html#vc" class="channel-card">
+							<span class="card-num">05</span>
+							<span class="card-title">VC＆聞き専</span>
+							<span class="card-desc">読み上げツール利用が中心なので、喋るのが苦手でも大丈夫です。</span>
+						</a>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</section>
 
-<h2><span class="uline">ようこそ、デタオク❗️公式サイトへ</span><span class="small">Welcome</span></h2>
+	<!-- News & Discord -->
+	<section class="section">
+		<div class="container">
+			<div class="split-layout reveal">
+				<div class="news-col">
+					<div class="section-head">
+						<h2>お知らせ</h2>
+					</div>
+					<dl class="news-list">
+						<div class="news-item">
+							<dt>
+								<time datetime="2026-12-19">2025/12/19</time>
+								<span class="news-badge">リニューアル</span>
+							</dt>
+							<dd>サイトがリニューアルされた。</dd>
+						</div>
+						<div class="news-item">
+							<dt>
+								<time datetime="2025-07-23">2025/07/23</time>
+								<span class="news-badge">サイト公開</span>
+							</dt>
+							<dd>サイトが公開され、後日google検索にも表示されるようになった。</dd>
+						</div>
+					</dl>
+				</div>
 
-<h3>デタオク❗️の概要</h3>
-<p>デタオク❗️は、roblox交通のデータを中心としたゲーム開発で使えるデータを購入・販売できるdiscordサーバーです。<br>1日平均6品が出品されます！</p>
-
-<h3>いますぐ参加したい？</h3>
-<p><a href="https://discord.gg/NwaPqJsG4k">ここから参加してください！</a></p>
-
-</section>
-
-<section>
-
-<h2><span class="uline">お知らせ</span><span class="small">What's new</span></h2>
-
-<dl class="new">
-<dt>2025/07/23<span>サイト公開</span></dt>
-<dd>サイトが公開され、後日google検索にも表示されるようになった。</dd>
-</dl>
-
-</section>
-
-</div>
-<!--/.main-->
-
-<div class="sub">
-
-<div class="box1">
-
-<h3>チャンネル集</h3>
-
-<nav>
-<ul class="submenu">
-<li><a href="channel.html#buy">販売</a></li>
-<li><a href="channel.html#please">制作依頼</a></li>
-<li><a href="channel.html#lookme">制作品チャット</a></li>
-<li><a href="channel.html#ads">宣伝</a></li>
-<li><a href="channel.html#vc">VC＆聞き専</a></li>
-</ul>
-</nav>
-
-</div>
-<!--/.box1-->
-
-<h3><a href="https://discord.gg/NwaPqJsG4k">discordに参加！</a></h3>
-
-	<iframe src="https://discordapp.com/widget?id=1388895555140321340&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
-
-</div>
-<!--/.sub-->
+				<aside class="discord-col">
+					<div class="section-head">
+						<h3><a href="https://discord.gg/NwaPqJsG4k">discordに参加！</a></h3>
+					</div>
+					<div class="widget-box">
+						<iframe src="https://discordapp.com/widget?id=1388895555140321340&theme=dark" width="350" height="460" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts" title="デタオク Discordサーバーウィジェット"></iframe>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
 
 </main>
 
-</div>
-<!--/#contents-->
-
-<ul id="footermenu">
-<li><a href="index.html">ホーム</a></li>
-<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
-<li><a href="channel.html">チャンネル集</a></li>
-<li><a href="contact.html">コンタクト</a></li>
-</ul>
-
-<footer>
-<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
-<span class="pr"><a href="https://template-party.com/" target="_blank">《Web Design:Template-Party》</a></span>
+<footer class="site-footer">
+	<div class="container footer-inner">
+		<ul id="footermenu">
+			<li><a href="index.html">ホーム</a></li>
+			<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
+			<li><a href="channel.html">チャンネル集</a></li>
+			<li><a href="robux/index.html">robux計算機</a></li>
+			<li><a href="contact.html">コンタクト</a></li>
+		</ul>
+		<div class="footer-meta">
+			<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
+			<span class="pr"><a href="https://template-party.com/" target="_blank" rel="noopener">《Web Design:Template-Party》</a></span>
+		</div>
+	</div>
 </footer>
 
-<!--ページの上部へ戻るボタン-->
-<div class="pagetop"><a href="#"><i class="fas fa-angle-double-up"></i></a></div>
+<button type="button" id="pagetop" class="pagetop-btn" aria-label="ページ上部へ戻る">&#8593;</button>
 
-</div>
-<!--/#container-->
-
-<!--開閉ボタン（ハンバーガーアイコン）-->
-<div id="menubar_hdr">
-<span></span><span></span><span></span>
-</div>
-
-<!--jQueryの読み込み-->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-
-<!--lightbox用jsファイルの読み込み-->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.10.0/js/lightbox-plus-jquery.min.js"></script>
-
-<!--スライドショー（slick）-->
-<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-<script src="js/slick.js"></script>
-
-<!--スライドショー（vegas）-->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vegas/2.5.4/vegas.min.js"></script>
 <script src="js/vegas.js"></script>
-
-<!--このテンプレート専用のスクリプト-->
-<script src="js/main.js"></script>
+<script src="js/home.js" defer></script>
 
 </body>
 </html>

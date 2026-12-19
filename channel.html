@@ -5,122 +5,141 @@
 <title>デタオク❗️ - チャンネル集</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="入るのに躊躇ってしまう人に適しているはずです">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
 
-<body>
+<body class="subpage">
 
-<div id="container">
+<header class="site-header">
+	<div class="header-inner">
+		<h1 id="logo">
+			<a href="index.html">
+				<img src="images/logo.png" alt="デタオク">
+				<span class="logo-text">デタオク</span>
+			</a>
+		</h1>
 
-<header>
-<h1 id="logo"><a href="index.html"><img src="images/logo.png" alt="SAMPLE COMPANY"></a></h1>
-	<!--開閉ブロック-->
-	<div id="menubar">
-		<nav>
+		<button type="button" id="nav-toggle" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+			<span></span>
+			<span></span>
+		</button>
+
+		<nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
 			<ul>
-				<li class="current"><a href="index.html">ホーム</a></li>
-				<li><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
-				<li><a href="">チャンネル紹介</a>
-					<ul>
+				<li><a href="index.html">ホーム</a></li>
+				<li class="has-sub current">
+					<a href="channel.html">チャンネル紹介</a>
+					<ul class="sub-menu">
 						<li><a href="channel.html#buy">販売</a></li>
 						<li><a href="channel.html#please">制作依頼</a></li>
 						<li><a href="channel.html#lookme">制作品チャット</a></li>
 						<li><a href="channel.html#ads">宣伝</a></li>
+						<li><a href="channel.html#vc">VC＆聞き専</a></li>
 					</ul>
 				</li>
+				<li><a href="robux/index.html">robux計算機</a></li>
 				<li><a href="contact.html">お問い合わせ/BAN解除申請</a></li>
-					<li><a href="robux/index.html">robux計算機</a></li>
+				<li class="nav-cta"><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
 			</ul>
 		</nav>
 	</div>
-	<!--/#menubar-->
 </header>
 
-<div id="contents">
+<main>
 
-<main class="column">
+	<section class="page-hero">
+		<div class="container">
+			<p class="hero-eyebrow">Channel List</p>
+			<h2 class="page-title">チャンネル集</h2>
+			<p class="page-lead">デタオク❗️のDiscordサーバー内で利用できる主なチャンネルの紹介です。</p>
+			<nav class="jump-nav" aria-label="ページ内リンク">
+				<a href="#buy">販売</a>
+				<a href="#please">制作依頼</a>
+				<a href="#lookme">制作品チャット</a>
+				<a href="#ads">宣伝</a>
+				<a href="#vc">VC＆聞き専</a>
+			</nav>
+		</div>
+	</section>
 
-<div class="main">
+	<section class="section section-tinted">
+		<div class="container">
+			<div class="split-layout reveal">
+				<div class="channel-detail-list">
+					<article id="buy" class="channel-detail">
+						<div class="channel-detail-head">
+							<span class="card-num">01</span>
+							<h3>販売</h3>
+						</div>
+						<p>一日平均６品出品されるチャンネル。無料から高価なものまで、様々な商品を取り揃えています。</p>
+					</article>
 
-<section>
+					<article id="please" class="channel-detail">
+						<div class="channel-detail-head">
+							<span class="card-num">02</span>
+							<h3>制作依頼</h3>
+						</div>
+						<p>モデル制作が上手くなくても、上手い人が制作代行してくれます。</p>
+					</article>
 
-<h2><span class="uline">チャンネル集</span><span class="small">Channel List</span></h2>
-	<h3 id="buy">販売</h3>
-	<p>一日平均６品出品されるチャンネル。無料から高価なものまで、様々な商品を取り揃えています。</p>
-	<h3 id="please">制作依頼</h3>
-	<p>モデル制作が上手くなくても、上手い人が制作代行してくれます。</p>
-	<h3 id="lookme">制作品チャット</h3>
-	<p>自分の制作物の写真などを公開するチャット。ここで上手い人に教わることもできます。</p>
-	<h3 id="ads">宣伝</h3>
-	<p>あなたの会社を100人超えの当サーバーで宣伝できます！<font color="red">discordの宣伝リンクは貼れません</font></p>
-	<h3 id="vc">VC＆聞き専</h3>
-	<p>ほとんどの人が喋らないで読み上げツールを使ってるので喋るのが苦手でも大丈夫！</p>
+					<article id="lookme" class="channel-detail">
+						<div class="channel-detail-head">
+							<span class="card-num">03</span>
+							<h3>制作品チャット</h3>
+						</div>
+						<p>自分の制作物の写真などを公開するチャット。ここで上手い人に教わることもできます。</p>
+					</article>
 
+					<article id="ads" class="channel-detail">
+						<div class="channel-detail-head">
+							<span class="card-num">04</span>
+							<h3>宣伝</h3>
+						</div>
+						<p>あなたの会社を100人超えの当サーバーで宣伝できます！<span class="notice-inline">discordの宣伝リンクは貼れません</span></p>
+					</article>
 
-</section>
+					<article id="vc" class="channel-detail">
+						<div class="channel-detail-head">
+							<span class="card-num">05</span>
+							<h3>VC＆聞き専</h3>
+						</div>
+						<p>ほとんどの人が喋らないで読み上げツールを使ってるので喋るのが苦手でも大丈夫！</p>
+					</article>
+				</div>
 
-</div>
-<!--/.main-->
-
-<div class="sub">
-
-<div class="box1">
-
-<h3>チャンネル集</h3>
-
-<nav>
-<ul class="submenu">
-<li><a href="channel.html#buy">販売</a></li>
-<li><a href="channel.html#please">制作依頼</a></li>
-<li><a href="channel.html#lookme">制作品チャット</a></li>
-<li><a href="channel.html#ads">宣伝</a></li>
-<li><a href="channel.html#vc">VC＆聞き専</a></li>
-</ul>
-</nav>
-
-</div>
-<!--/.box1-->
-
-<h3><a href="https://discord.gg/NwaPqJsG4k">discordに参加！</a></h3>
-
-	<iframe src="https://discordapp.com/widget?id=1388895555140321340&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
-
-</div>
-<!--/.sub-->
+				<aside class="discord-col">
+					<div class="section-head">
+						<h3><a href="https://discord.gg/NwaPqJsG4k">discordに参加！</a></h3>
+					</div>
+					<div class="widget-box">
+						<iframe src="https://discordapp.com/widget?id=1388895555140321340&theme=dark" width="350" height="460" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts" title="デタオク Discordサーバーウィジェット"></iframe>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</section>
 
 </main>
 
-</div>
-<!--/#contents-->
-
-<ul id="footermenu">
-<li><a href="index.html">ホーム</a></li>
-<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
-<li><a href="channel.html">チャンネル集</a></li>
-<li><a href="contact.html">コンタクト</a></li>
-</ul>
-
-<footer>
-<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
-<span class="pr"><a href="https://template-party.com/" target="_blank">《Web Design:Template-Party》</a></span>
+<footer class="site-footer">
+	<div class="container footer-inner">
+		<ul id="footermenu">
+			<li><a href="index.html">ホーム</a></li>
+			<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
+			<li><a href="channel.html">チャンネル集</a></li>
+			<li><a href="robux/index.html">robux計算機</a></li>
+			<li><a href="contact.html">コンタクト</a></li>
+		</ul>
+		<div class="footer-meta">
+			<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
+			<span class="pr"><a href="https://template-party.com/" target="_blank" rel="noopener">《Web Design:Template-Party》</a></span>
+		</div>
+	</div>
 </footer>
 
-<!--ページの上部へ戻るボタン-->
-<div class="pagetop"><a href="#"><i class="fas fa-angle-double-up"></i></a></div>
+<button type="button" id="pagetop" class="pagetop-btn" aria-label="ページ上部へ戻る">&#8593;</button>
 
-</div>
-<!--/#container-->
-
-<!--開閉ボタン（ハンバーガーアイコン）-->
-<div id="menubar_hdr">
-<span></span><span></span><span></span>
-</div>
-
-<!--jQueryの読み込み-->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-
-<!--このテンプレート専用のスクリプト-->
-<script src="js/main.js"></script>
+<script src="js/home.js" defer></script>
 
 </body>
 </html>

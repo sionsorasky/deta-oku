@@ -1,169 +1,115 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="robuxの取引やパスの作成時に使える計算機です。パス販売者の利益またはパス購入者の支払額で計算することができます。" />
-  <title>robux取引専用計算機 - デタオク❗️</title>
-  <style>
-    :root {
-      --primary-color: #4CAF50;
-      --background-color: #f4f4f4;
-      --text-color: #333;
-      --border-radius: 10px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', sans-serif;
-      background-color: var(--background-color);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-    }
-
-    .container {
-      background: #fff;
-      padding: 2rem;
-      border-radius: var(--border-radius);
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      width: 90%;
-      max-width: 400px;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 1.5rem;
-      color: var(--text-color);
-      margin-bottom: 1rem;
-    }
-
-    /* トグルボタン風ラジオ */
-    .mode-select {
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 1rem;
-    }
-
-    .mode-select input {
-      display: none;
-    }
-
-    .mode-select label {
-      flex: 1;
-      padding: 0.5rem;
-      margin: 0 0.25rem;
-      text-align: center;
-      border-radius: var(--border-radius);
-      border: 2px solid var(--primary-color);
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: all 0.2s;
-      background-color: #fff;
-      color: var(--primary-color);
-      user-select: none;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); /* 押していない方：影濃いめ */
-    }
-
-    .mode-select input:checked + label {
-      background-color: var(--primary-color);
-      color: #fff;
-      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15); /* 押している方：影薄め */
-    }
-
-    input[type="number"] {
-      width: 100%;
-      padding: 0.75rem;
-      font-size: 1.2rem;
-      border: 2px solid #ddd;
-      border-radius: var(--border-radius);
-      margin-bottom: 1rem;
-      transition: border 0.2s;
-    }
-
-    input[type="number"]:focus {
-      border-color: var(--primary-color);
-      outline: none;
-    }
-
-    button {
-      background-color: var(--primary-color);
-      color: white;
-      padding: 0.75rem 1.5rem;
-      font-size: 1.2rem;
-      border: none;
-      border-radius: var(--border-radius);
-      cursor: pointer;
-      width: 100%;
-      transition: background-color 0.2s;
-      margin-top: 0.5rem;
-    }
-
-    button:hover {
-      background-color: #45a049;
-    }
-
-    #result {
-      margin-top: 1.5rem;
-      font-size: 1.4rem;
-      color: var(--text-color);
-    }
-
-    .history {
-      margin-top: 1.5rem;
-      text-align: left;
-      font-size: 0.9rem;
-      background: #fafafa;
-      padding: 0.5rem;
-      border-radius: var(--border-radius);
-    }
-
-    .history h2 {
-      font-size: 1rem;
-      margin-top: 0;
-    }
-
-    @media (max-width: 480px) {
-      h1 {
-        font-size: 1.3rem;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="robuxの取引やパスの作成時に使える計算機です。パス販売者の利益またはパス購入者の支払額で計算することができます。">
+<title>robux取引専用計算機 - デタオク❗️</title>
+<link rel="stylesheet" href="../css/home.css">
 </head>
-<body>
-<div class="container">
-  <h1>金額を入力してください</h1>
-  <p>どちらの値で計算しますか？</p>
-  <div class="mode-select">
-    <input type="radio" id="modeUp" name="mode" value="up" checked>
-    <label for="modeUp">販売者側の収入</label>
 
-    <input type="radio" id="modeDown" name="mode" value="down">
-    <label for="modeDown">購入者の支払額</label>
-  </div>
+<body class="subpage">
 
-  <input type="number" id="inputNumber" placeholder="数字を入力" />
-  <button onclick="calculate()">計算する</button>
+<header class="site-header">
+	<div class="header-inner">
+		<h1 id="logo">
+			<a href="../index.html">
+				<img src="../images/logo.png" alt="デタオク">
+				<span class="logo-text">デタオク</span>
+			</a>
+		</h1>
 
-  <div id="result"></div>
+		<button type="button" id="nav-toggle" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+			<span></span>
+			<span></span>
+		</button>
 
-  <div class="history">
-    <h2>過去の計算（最大5件）</h2>
-    <ul id="historyList"></ul>
-  </div>
-  <button id="clearHistoryBtn" style="background:#f44336; margin-top: 10px;">履歴を削除</button>
-</div>
+		<nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+			<ul>
+				<li><a href="../index.html">ホーム</a></li>
+				<li class="has-sub">
+					<a href="../channel.html">チャンネル紹介</a>
+					<ul class="sub-menu">
+						<li><a href="../channel.html#buy">販売</a></li>
+						<li><a href="../channel.html#please">制作依頼</a></li>
+						<li><a href="../channel.html#lookme">制作品チャット</a></li>
+						<li><a href="../channel.html#ads">宣伝</a></li>
+						<li><a href="../channel.html#vc">VC＆聞き専</a></li>
+					</ul>
+				</li>
+				<li class="current"><a href="index.html">robux計算機</a></li>
+				<li><a href="../contact.html">お問い合わせ/BAN解除申請</a></li>
+				<li class="nav-cta"><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
 
+<main>
+
+	<section class="page-hero">
+		<div class="container">
+			<p class="hero-eyebrow">Tool</p>
+			<h2 class="page-title">robux取引専用計算機</h2>
+			<p class="page-lead">パス販売者の利益またはパス購入者の支払額をもとに、手数料（30%）を考慮した金額を簡単に計算できます。</p>
+		</div>
+	</section>
+
+	<section class="section section-tinted">
+		<div class="container reveal">
+			<div class="calc-layout">
+				<div class="calc-card">
+					<h2>金額を入力してください</h2>
+					<p class="calc-sub">どちらの値で計算しますか？</p>
+
+					<div class="mode-select">
+						<input type="radio" id="modeUp" name="mode" value="up" checked>
+						<label for="modeUp">販売者側の収入</label>
+
+						<input type="radio" id="modeDown" name="mode" value="down">
+						<label for="modeDown">購入者の支払額</label>
+					</div>
+
+					<input type="number" id="inputNumber" class="calc-input" placeholder="数字を入力" inputmode="numeric">
+					<button type="button" class="calc-submit" onclick="calculate()">計算する</button>
+
+					<div id="result" class="calc-result" aria-live="polite"></div>
+				</div>
+
+				<aside class="history-card">
+					<h3>過去の計算（最大5件）</h3>
+					<ul id="historyList"></ul>
+					<button type="button" id="clearHistoryBtn" class="btn-danger-outline">履歴を削除</button>
+				</aside>
+			</div>
+		</div>
+	</section>
+
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-inner">
+		<ul id="footermenu">
+			<li><a href="../index.html">ホーム</a></li>
+			<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
+			<li><a href="../channel.html">チャンネル集</a></li>
+			<li><a href="index.html">robux計算機</a></li>
+			<li><a href="../contact.html">コンタクト</a></li>
+		</ul>
+		<div class="footer-meta">
+			<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
+			<span class="pr"><a href="https://template-party.com/" target="_blank" rel="noopener">《Web Design:Template-Party》</a></span>
+		</div>
+	</div>
+</footer>
+
+<button type="button" id="pagetop" class="pagetop-btn" aria-label="ページ上部へ戻る">&#8593;</button>
+
+<script src="../js/home.js" defer></script>
 <script>
   function setCookie(name, value, days) {
     const date = new Date();
-    date.setTime(date.getTime() + (days*24*60*60*1000));
+    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
     document.cookie = `${name}=${encodeURIComponent(value)}; expires=${date.toUTCString()}; path=/`;
   }
 
@@ -178,7 +124,6 @@
     return "";
   }
 
-  // Cookieを削除する関数
   function deleteCookie(name) {
     document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
   }
@@ -236,7 +181,10 @@
     renderHistory();
   }
 
-  // 履歴削除ボタンのイベント
+  document.getElementById("inputNumber").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") calculate();
+  });
+
   document.getElementById("clearHistoryBtn").addEventListener("click", () => {
     if (confirm("本当に履歴を削除しますか？")) {
       deleteCookie("calcHistory");

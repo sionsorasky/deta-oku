@@ -2,83 +2,88 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-	<title>デタオク❗️ - お問い合わせ</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="BANされた？運営に相談したい？ここから相談できます">
-<link rel="stylesheet" href="css/style.css">
+<title>デタオク❗️ - お問い合わせ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BANされた？運営に相談したい？ここから相談できます">
+<link rel="stylesheet" href="css/home.css">
 </head>
 
-<body>
+<body class="subpage">
 
-<div id="container">
+<header class="site-header">
+	<div class="header-inner">
+		<h1 id="logo">
+			<a href="index.html">
+				<img src="images/logo.png" alt="デタオク">
+				<span class="logo-text">デタオク</span>
+			</a>
+		</h1>
 
-<header>
-<h1 id="logo"><a href="index.html"><img src="images/logo.png" alt="SAMPLE COMPANY"></a></h1>
-	<!--開閉ブロック-->
-	<div id="menubar">
-		<nav>
+		<button type="button" id="nav-toggle" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+			<span></span>
+			<span></span>
+		</button>
+
+		<nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
 			<ul>
-				<li class="current"><a href="index.html">ホーム</a></li>
-				<li><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
-				<li><a href="">チャンネル紹介</a>
-					<ul>
+				<li><a href="index.html">ホーム</a></li>
+				<li class="has-sub">
+					<a href="channel.html">チャンネル紹介</a>
+					<ul class="sub-menu">
 						<li><a href="channel.html#buy">販売</a></li>
 						<li><a href="channel.html#please">制作依頼</a></li>
 						<li><a href="channel.html#lookme">制作品チャット</a></li>
 						<li><a href="channel.html#ads">宣伝</a></li>
+						<li><a href="channel.html#vc">VC＆聞き専</a></li>
 					</ul>
 				</li>
-				<li><a href="contact.html">お問い合わせ/BAN解除申請</a></li>
-					<li><a href="robux/index.html">robux計算機</a></li>
+				<li><a href="robux/index.html">robux計算機</a></li>
+				<li class="current"><a href="contact.html">お問い合わせ/BAN解除申請</a></li>
+				<li class="nav-cta"><a href="https://discord.gg/NwaPqJsG4k">参加！</a></li>
 			</ul>
 		</nav>
 	</div>
-	<!--/#menubar-->
 </header>
-
-<div id="contents">
 
 <main>
 
-<section>
+	<section class="page-hero">
+		<div class="container">
+			<p class="hero-eyebrow">Contact</p>
+			<h2 class="page-title">お問い合わせ / BAN解除申請</h2>
+			<p class="page-lead">運営へのご相談やBAN解除申請は、以下のフォームからお送りください。</p>
+		</div>
+	</section>
 
-	<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc9HrHfIUVknpLe3TdGb7V5S-i1hJsNjAlMSEYgzVNA8Hzbdw/viewform?embedded=true" width="640" height="692" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
-
-</section>
+	<section class="section section-tinted">
+		<div class="container reveal">
+			<div class="form-card">
+				<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc9HrHfIUVknpLe3TdGb7V5S-i1hJsNjAlMSEYgzVNA8Hzbdw/viewform?embedded=true" width="640" height="692" frameborder="0" marginheight="0" marginwidth="0" title="お問い合わせ・BAN解除申請フォーム">読み込んでいます…</iframe>
+			</div>
+		</div>
+	</section>
 
 </main>
 
-</div>
-<!--/#contents-->
+<footer class="site-footer">
+	<div class="container footer-inner">
+		<ul id="footermenu">
+			<li><a href="index.html">ホーム</a></li>
+			<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
+			<li><a href="channel.html">チャンネル集</a></li>
+			<li><a href="robux/index.html">robux計算機</a></li>
+			<li><a href="contact.html">コンタクト</a></li>
+		</ul>
+		<div class="footer-meta">
+			<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
+			<span class="pr"><a href="https://template-party.com/" target="_blank" rel="noopener">《Web Design:Template-Party》</a></span>
+		</div>
+	</div>
+</footer>
 
-	<ul id="footermenu">
-		<li><a href="index.html">ホーム</a></li>
-		<li><a href="https://discord.gg/NwaPqJsG4k">参加</a></li>
-		<li><a href="channel.html">チャンネル集</a></li>
-		<li><a href="contact.html">コンタクト</a></li>
-	</ul>
+<button type="button" id="pagetop" class="pagetop-btn" aria-label="ページ上部へ戻る">&#8593;</button>
 
-	<footer>
-		<small>Copyright&copy; <a href="https://discord.gg/NwaPqJsG4k">デタオク❗️</a> All Rights Reserved.</small>
-		<span class="pr"><a href="https://template-party.com/" target="_blank">《Web Design:Template-Party》</a></span>
-	</footer>
-
-<!--ページの上部へ戻るボタン-->
-<div class="pagetop"><a href="#"><i class="fas fa-angle-double-up"></i></a></div>
-
-</div>
-<!--/#container-->
-
-<!--開閉ボタン（ハンバーガーアイコン）-->
-<div id="menubar_hdr">
-<span></span><span></span><span></span>
-</div>
-
-<!--jQueryの読み込み-->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-
-<!--このテンプレート専用のスクリプト-->
-<script src="js/main.js"></script>
+<script src="js/home.js" defer></script>
 
 </body>
 </html>
