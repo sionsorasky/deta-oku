@@ -84,3 +84,24 @@
 		}
 	}
 })();
+
+// Responsive scaling for fixed 728x90 ad banner
+(function () {
+	'use strict';
+	const adViewports = document.querySelectorAll('.ad-viewport');
+	if (adViewports.length === 0) return;
+
+	const scaleAds = () => {
+		adViewports.forEach((vp) => {
+			const inner = vp.querySelector('.ad-inner');
+			if (!inner) return;
+			const available = vp.clientWidth;
+			const scale = Math.min(1, available / 728);
+			inner.style.transform = `scale(${scale})`;
+			vp.style.height = `${Math.round(90 * scale)}px`;
+		});
+	};
+
+	scaleAds();
+	window.addEventListener('resize', scaleAds, { passive: true });
+})();
